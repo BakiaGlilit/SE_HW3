@@ -98,8 +98,15 @@ public class Polynomial {
 	 * @post: this polynomial is not changed
 	 */
 	public Polynomial multiply(double a) {
-		// TODO (Question 3): implement
-		return null;
+		int degree = this.getDegree();
+
+		double[] result = new double[degree + 1];
+
+		for (int i = 0; i <= degree; i++) {
+			result[i] = a * this.getCoefficient(i);
+		}
+
+		return new Polynomial(result);
 	}
 
 	/*
