@@ -60,7 +60,17 @@ public class Polynomial {
 	 * @pre: n >= 0
 	 */
 	public void setCoefficient(int n, double c) {
-		// TODO (Question 2): implement
+		if (n >= this.coefficients.length) {
+			double[] newCoefficients = new double[n + 1];
+
+			for (int i = 0; i < this.coefficients.length; i++) {
+				newCoefficients[i] = this.coefficients[i];
+			}
+
+			this.coefficients = newCoefficients;
+		}
+
+		this.coefficients[n] = c;
 	}
 
 	/*
